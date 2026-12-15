@@ -3,8 +3,8 @@ spring:
     name: recruitment-api
   datasource:
     url: ${DB_URL:jdbc:postgresql://localhost:5432/recruitment}
-    username: ${DB_USERNAME:recruitment}
-    password: ${DB_PASSWORD:recruitment}
+    username: ${DB_USERNAME:postgres}
+    password: 123456
   jpa:
     open-in-view: false
     hibernate:
